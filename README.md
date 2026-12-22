@@ -62,8 +62,4 @@ B.Tech – Computer Science Engineering (AIML)
 
 GitHub: Yashwalia022
 
-🔗 Project Repository
-
-Student Mental Health Score Prediction – GitHub
-
 ⭐ If you find this project interesting, consider giving it a star!
